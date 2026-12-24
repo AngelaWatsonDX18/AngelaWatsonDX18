@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi all, I'm AngelaWatsonDX18 🍵
 
-<!--
-**AngelaWatsonDX18/AngelaWatsonDX18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student · native Indonesian, learning Vietnamese
 
-Here are some ideas to get you started:
+**Daily drivers:** Python, Go & Rust, Julia, TypeScript & Node.js, Haskell, Perl, R
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Away from the keyboard
+
+- Enjoys home labs and fermentation
+- Happiest with a coffee and a blank page
+
+### Quick intro
+
+- 🌱 Learning Estonian and Dutch
+- 📍 Based in Vancouver, Canada
+- 🗣️ Native Swedish, conversational French
+- 🔭 Currently building a self-hosted dashboard
+
+### Languages
+
+- Speaks Spanish, Arabic & a bit of Bulgarian
+
+### Things I'm into
+
+- debugging
+- open source
+- open source
